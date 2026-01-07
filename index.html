@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Barista Shorthand Converter</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header class="header">
+        <h1>Barista Converter</h1>
+        <p class="subtitle">Type or speak your order.</p>
+      </header>
+
+      <section class="input-section">
+        <textarea
+          id="order-input"
+          class="input"
+          rows="3"
+          placeholder="Example: Can I order decaf vanilla latte with nonfat milk. Also make it extra hot. Three shots please."
+        ></textarea>
+        <div class="controls">
+          <button id="clear-btn" class="btn secondary" type="button">Clear</button>
+          <button id="speech-btn" class="btn" type="button">Speak Order</button>
+          <button id="copy-btn" class="btn primary" type="button">Copy Codes</button>
+        </div>
+      </section>
+
+      <section class="output-section">
+        <h2 class="label">Cup Codes</h2>
+        <div id="codes-output" class="codes"></div>
+        <div id="debug-output" class="debug" hidden></div>
+      </section>
+
+
+      <footer class="footer">
+      </footer>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+  </html>
+
+

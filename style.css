@@ -1,0 +1,102 @@
+:root {
+  --bg: #0b0f14;
+  --panel: #111723;
+  --muted: #7b8da1;
+  --text: #e8eef6;
+  --accent: #4f80ff;
+  --accent-2: #00c2a8;
+  --border: #1e2a3a;
+}
+
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+body {
+  margin: 0;
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+  background: radial-gradient(1200px 800px at 10% 10%, #0e1521, var(--bg)) no-repeat fixed;
+  color: var(--text);
+}
+
+.container {
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.header { margin-bottom: 16px; }
+.header h1 { margin: 0 0 8px; font-size: 28px; letter-spacing: 0.3px; }
+.subtitle { margin: 0; color: var(--muted); }
+
+.input-section, .output-section, .examples {
+  background: linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.01));
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 16px;
+  margin: 16px 0;
+}
+
+.label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.input {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--panel);
+  color: var(--text);
+  outline: none;
+  transition: border 0.15s ease;
+}
+.input::placeholder {
+  color: var(--muted);
+  opacity: 1; /* Firefox default opacity */
+}
+.input:focus { border-color: var(--accent); }
+
+.controls { display: flex; gap: 8px; margin-top: 12px; }
+.inline-controls, .view-toggle { display: none; }
+.btn {
+  cursor: pointer;
+  border: 1px solid var(--border);
+  background: var(--panel);
+  color: var(--text);
+  padding: 10px 14px;
+  border-radius: 10px;
+  font-weight: 600;
+}
+.btn.primary { border-color: var(--accent); }
+.btn.secondary { border-color: var(--accent-2); }
+.btn.speech-active { background: var(--accent); color: var(--text); border-color: var(--accent); }
+.btn:active { transform: translateY(1px); }
+
+.codes {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  white-space: pre;
+  font-size: 22px;
+  line-height: 1.8;
+  min-height: 120px;
+  padding: 12px 14px;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+
+
+
+.debug { color: var(--muted); font-size: 12px; margin-top: 8px; white-space: pre-wrap; }
+
+.examples ul { list-style: none; padding: 0; margin: 0; }
+.examples li { display: flex; align-items: center; gap: 10px; margin: 8px 0; }
+.example { cursor: pointer; background: transparent; border: none; color: var(--accent); padding: 0; }
+.example:hover { text-decoration: underline; }
+.example-result { color: var(--muted); }
+
+.lists, .list { display: none; }
+
+.footer { margin-top: 20px; color: var(--muted); }
+
+
